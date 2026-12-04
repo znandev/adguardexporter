@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS certs
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS certs
 RUN apk add --no-cache ca-certificates
 
 FROM scratch
