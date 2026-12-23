@@ -14,10 +14,10 @@ github.com/maxmind/mmdbwriter v1.2.0 h1:hyvDopImmgvle3aR8AaddxXnT0iQH2KWJX3vNfkw
 github.com/maxmind/mmdbwriter v1.2.0/go.mod h1:EQmKHhk2y9DRVvyNxwCLKC5FrkXZLx4snc5OlLY5XLE=
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA=
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822/go.mod h1:+n7T8mK8HuQTcFwEeznm/DIxMOiR9yIdICNftLE1DvQ=
-github.com/oschwald/geoip2-golang/v2 v2.6.0 h1:+j6xsEpjxbGMwPZf+rVZcVeoO5H2Cc+lvaJrM6aOCic=
-github.com/oschwald/geoip2-golang/v2 v2.6.0/go.mod h1:RhjnjmikL4n6T3VecU5g+kEN3WAQAicCCtbkjZV/wkw=
-github.com/oschwald/maxminddb-golang/v2 v2.10.0 h1:Z7Cq8Dl9iiyQ9sBxzztBJhOqzq6lQMvomp4T5qYLP2s=
-github.com/oschwald/maxminddb-golang/v2 v2.10.0/go.mod h1:balJ80y0pK5I+gxCB0nuuLm0j3/HQFkS/Q6lqX0R76g=
+github.com/oschwald/geoip2-golang/v2 v2.6.1 h1:YRjB/t46+3ArUXhStasPWg5B6L3AF0CVDXBpiRxO9BI=
+github.com/oschwald/geoip2-golang/v2 v2.6.1/go.mod h1:6HPuXDox4gNi4zrzowo9+mf90XizC310tTmjFAtdRPU=
+github.com/oschwald/maxminddb-golang/v2 v2.10.1 h1:IOrXOceQ5fUWbqqCWz1gV7D/MYLL07njiqOQxwUyBtU=
+github.com/oschwald/maxminddb-golang/v2 v2.10.1/go.mod h1:Pa8lHweGM332JQzr4K6OXe9oYKtW0/3SofTjN5EPi/I=
 github.com/prometheus/client_golang v1.25.0 h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0=
 github.com/prometheus/client_golang v1.25.0/go.mod h1:j2X/4/kaQHLPnmyEU8zjmkndo1T317VpCIQEml8LTKk=
 github.com/prometheus/client_model v0.6.3 h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo=
